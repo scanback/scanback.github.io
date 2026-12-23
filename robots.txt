@@ -42,6 +42,6 @@ User-agent: MoonshotBot
 Allow: /
 
 User-agent: Yandex
-Disallow: /
+Allow: /
 
 Sitemap: https://canback.net/sitemap.xml
